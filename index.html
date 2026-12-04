@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Моя страница</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a href="#" class="logo">MySite</a>
+        <nav>
+          <ul class="menu">
+            <li><a href="#home" class="active">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="home" class="hero">
+        <div class="hero-badge anim-up" style="--d: 0s">
+          <span class="pulse-dot"></span> Набор открыт · Весна 2026
+        </div>
+
+        <h1 class="anim-up" style="--d: 0.12s">
+          Создавайте современные сайты с
+          <span class="text-gradient">живой анимацией</span>
+        </h1>
+
+        <p class="hero-lead anim-up" style="--d: 0.24s">
+          Краткое описание выгоды вашего проекта в 1–2 предложениях.
+        </p>
+
+        <div class="hero-actions anim-up" style="--d: 0.36s">
+          <a href="#services" class="btn-primary"
+            >Начать <span class="btn-arrow">→</span></a
+          >
+          <a href="#about" class="btn-ghost"
+            >Подробнее <span class="btn-arrow">→</span></a
+          >
+        </div>
+
+        <h1>Добро пожаловать!</h1>
+        <p>Это учебная страница с навигацией и футером.</p>
+      </section>
+      <section id="about" class="block">
+        <h2>О нас</h2>
+        <p>
+          Здесь текст о вашей компании или проекте. Прокрутите страницу — панель
+          остаётся сверху.
+        </p>
+      </section>
+      <section id="services" class="block">
+        <h2>Услуги</h2>
+        <p>
+          Описание услуг. Добавьте столько текста, чтобы появилась прокрутка.
+        </p>
+      </section>
+      <section id="contacts" class="block">
+        <h2>Контакты</h2>
+        <p>Свяжитесь с нами по e-mail или в соцсетях (см. футер).</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <h3>MySite</h3>
+          <p>Учебный проект по HTML и CSS.</p>
+        </div>
+        <div>
+          <h3>Меню</h3>
+          <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Контакты</h3>
+          <p>info@mysite.kg</p>
+          <p>+996 700 000 000</p>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 MySite. Все права защищены.</p>
+    </footer>
+  </body>
+</html>
