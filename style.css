@@ -331,3 +331,92 @@ ul {
     transform: translateY(-14px);
   }
 }
+.section {
+  padding: clamp(56px, 7vw, 92px) 0;
+}
+.section-head {
+  max-width: 660px;
+  margin-bottom: 36px;
+}
+.section-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.14);
+  color: #a5b4fc;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.section-head h2 {
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  line-height: 1.18;
+}
+.section {
+  padding: clamp(56px, 7vw, 92px) 0;
+}
+.section-head {
+  max-width: 660px;
+  margin-bottom: 36px;
+}
+.section-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.14);
+  color: #a5b4fc;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.section-head h2 {
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  line-height: 1.18;
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 22px;
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 22px;
+}
+.service-card:hover,
+.service-card:focus-within {
+  transform: translateY(-6px);
+  border-color: rgba(129, 140, 248, 0.65);
+}
+.service-card__art {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.45s var(--ease-out);
+}
+.service-card:hover .service-card__art {
+  transform: scale(1.06);
+}
+.v1-services:has(#f-coffee:checked) .catalog-card:not([data-cat="coffee"]),
+.v1-services:has(#f-bakery:checked) .catalog-card:not([data-cat="bakery"]) {
+  display: none;
+}
+@media (max-width: 900px) {
+  .pricing-grid,
+  .about-split {
+    grid-template-columns: 1fr;
+  }
+  .bento-card--wide,
+  .bento-card--accent,
+  .bento-card--third {
+    grid-column: span 12;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
