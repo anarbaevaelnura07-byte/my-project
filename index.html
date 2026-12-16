@@ -101,5 +101,92 @@
         </div>
       </div>
     </section>
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Частые вопросы</span>
+          <h2>Ответы перед обращением</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" name="faq" open>
+            <summary>Как быстро вы отвечаете на заявку?</summary>
+            <div class="faq-item__body">
+              Отвечаем в течение 2 рабочих часов с 09:00 до 19:00.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <div class="container contacts-layout">
+      <address class="contact-info">
+        <h3>Прямые контакты</h3>
+        <ul class="contact-list">
+          <li><a href="mailto:info@mysite.kg">info@mysite.kg</a></li>
+          <li><a href="tel:+996700000000">+996 700 000 000</a></li>
+          <li>г. Бишкек, пр. Чуй, 128</li>
+        </ul>
+      </address>
+      <!-- правая колонка: <form> -->
+    </div>
+    <form class="contact-form" action="#form-sent" method="get">
+      <div class="form-row">
+        <div class="field">
+          <label for="user-name">Ваше имя *</label>
+          <input
+            id="user-name"
+            name="name"
+            type="text"
+            required
+            minlength="2"
+            autocomplete="name"
+            placeholder="Айдана"
+          />
+          <span class="field-error">Введите минимум 2 символа</span>
+        </div>
+        <div class="field">
+          <label for="user-email">Email *</label>
+          <input
+            id="user-email"
+            name="email"
+            type="email"
+            required
+            autocomplete="email"
+            placeholder="aidana@mail.kg"
+          />
+          <span class="field-error">Укажите корректный адрес с @</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="user-phone">Телефон</label>
+        <input
+          id="user-phone"
+          name="phone"
+          type="tel"
+          inputmode="tel"
+          pattern="[\+\d\s\
+\(\)]{9,18}"
+          autocomplete="tel"
+        />
+      </div>
+      <div class="field">
+        <label for="user-msg">Сообщение *</label>
+        <textarea
+          id="user-msg"
+          name="message"
+          rows="4"
+          required
+          minlength="10"
+        ></textarea>
+      </div>
+      <label class="check-row"
+        ><input type="checkbox" name="agree" required /><span
+          >Согласен на обработку данных</span
+        ></label
+      >
+      <button type="submit" class="btn-primary">Отправить заявку →</button>
+      <div id="form-sent" class="form-toast" role="status">
+        <span>✓ Заявка принята!</span><a href="#contacts">Закрыть</a>
+      </div>
+    </form>
   </body>
 </html>
