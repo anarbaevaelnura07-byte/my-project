@@ -532,6 +532,7 @@ ul {
 .form-toast:target {
   display: flex;
 }
+
 .zone-chip input {
   position: absolute;
   opacity: 0;
@@ -547,6 +548,7 @@ ul {
   outline: 2px solid #fbbf24;
   outline-offset: 2px;
 }
+
 @media (max-width: 820px) {
   .contacts-layout,
   .form-row {
